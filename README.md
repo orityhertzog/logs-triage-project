@@ -4,6 +4,7 @@
 - Create a `.env` file with your Gemini API key
     - If you're using the `ai` sdk, make sure to save your key in `GOOGLE_GENERATIVE_AI_API_KEY` instead of `GEMINI_API_KEY`
     - Get a free API key from: https://aistudio.google.com/app/apikey
+    - `GEMINI_MODEL` also reads from `.env`, so add it as well with the model name you wish to use
 - Run `npm run dev` to run the agent
 - Change `LOG_FILE_NUMBER` in `logTriageService.ts` to test different scenarios (1-5)
 
